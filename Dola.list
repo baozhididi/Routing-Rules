@@ -1,0 +1,18 @@
+# name=Dola / 豆包国际版规则
+# Dola / ByteDance overseas Doubao Rules
+# Loon 导入时自选代理组，不要选美国组（Dola 地区锁：美国、加拿大、澳洲、中国大陆不可用）
+# 来源：Dola 官方防火墙白名单 2026-12-01 + dola.com 网页实测 + DolaAI-API 逆向（api16-normal-i18n-myb.dola.com 已被 dola.com 后缀覆盖）
+# 2026-12-08：不含国内域名（doubao.com 等），不含 TikTok / 飞书 / CapCut 共享域名
+# 核心 5 条，只属于 Dola
+DOMAIN-SUFFIX,dola.com
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,ciciaicdn.com
+DOMAIN-SUFFIX,dolacdn.com
+# 海外接口 6 条，Dola 网页实测也在用，字节海外通用接口
+DOMAIN-SUFFIX,byteintlapi.com
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,byteoversea.net
+DOMAIN-SUFFIX,byteintl.com
+DOMAIN-SUFFIX,byteintl.net
+DOMAIN-SUFFIX,bytedapm.com
