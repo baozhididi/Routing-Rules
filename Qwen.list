@@ -1,0 +1,24 @@
+# name=Qwen / 通义千问规则
+# Qwen / Tongyi Qianwen Rules
+# Loon 导入时选 DIRECT，不要选代理组
+# 来源：yfamilys Qwen.list（11 条，已核对 raw）+ 阿里官方 DashScope 文档 + 用户 Loon 日志
+# 2026-12-07：yfamilys 只写了 DOMAIN,dashscope.aliyuncs.com，漏了国际/美国/香港端点和业务空间域名，改成后缀并补齐；uc.cmd 不解析公网 DNS，是 UC 内核本地命令通道，必须 DIRECT，不能走代理
+# 千问网页 / App
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,qianwen.aliyun.com
+DOMAIN-SUFFIX,tongyi.com
+DOMAIN-SUFFIX,tongyi.aliyun.com
+# Qoder
+DOMAIN-SUFFIX,qoder.cn
+DOMAIN-SUFFIX,qoder.com.cn
+DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+# DashScope / 百炼 API：dashscope 后缀覆盖 cn-hongkong.dashscope.aliyuncs.com 等子域
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,dashscope-us.aliyuncs.com
+DOMAIN-SUFFIX,maas.aliyuncs.com
+DOMAIN,bailian.console.aliyun.com
+# UC 内核本地命令通道，不是公网域名，公网 DNS 查不到，必须 DIRECT
+DOMAIN,uc.cmd
