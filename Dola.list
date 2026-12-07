@@ -16,3 +16,9 @@ DOMAIN-SUFFIX,byteoversea.net
 DOMAIN-SUFFIX,byteintl.com
 DOMAIN-SUFFIX,byteintl.net
 DOMAIN-SUFFIX,bytedapm.com
+# IP 直连 5 条，2026-12-08 用户 Loon 日志：纯 IP 无域名，掉 FINAL 走美国 US-TEST-02 失败，按 /32 单加，不扩段
+IP-CIDR,34.128.134.242/32,no-resolve
+IP-CIDR,167.82.86.73/32,no-resolve
+IP-CIDR,23.62.54.148/32,no-resolve
+IP-CIDR,23.62.54.136/32,no-resolve
+IP-CIDR,23.210.216.170/32,no-resolve
